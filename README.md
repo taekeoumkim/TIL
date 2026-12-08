@@ -535,3 +535,12 @@
 
 - 2026-11-25
   - [VLM API와 이미지 정보 추출](Image_Analysis/2026-11-25_Text_Analysis_11.md)
+
+
+## Image_Analysis
+
+- 2026-12-08
+  - [RAG의 개념과 구조](RAG/2026-12-08_RAG_1.md)
+
+- 2026-12-08
+  - [문서 전처리와 청킹](RAG/2026-12-08_RAG_2.md)
