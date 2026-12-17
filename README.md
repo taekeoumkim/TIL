@@ -572,17 +572,17 @@
 - 2026-12-16
   - [Agent 구조와 업무 흐름 설계](AI_Agent/2026-12-16_AI_Agent_2.md)
 
-- 2026-12-16
-  - [Tool Calling의 개념과 구조](AI_Agent/2026-12-16_AI_Agent_3.md)
+- 2026-12-17
+  - [Tool Calling의 개념과 구조](AI_Agent/2026-12-17_AI_Agent_3.md)
 
 - 2026-12-17
   - [Tool Calling을 활용한 데이터 연동](AI_Agent/2026-12-17_AI_Agent_4.md)
 
-- 2026-12-17
-  - [MCP의 개념과 구조](AI_Agent/2026-12-17_AI_Agent_5.md)
+- 2026-12-18
+  - [MCP의 개념과 구조](AI_Agent/2026-12-18_AI_Agent_5.md)
 
-- 2026-12-17
-  - [MCP를 활용한 외부 도구 연동](AI_Agent/2026-12-17_AI_Agent_6.md)
+- 2026-12-18
+  - [MCP를 활용한 외부 도구 연동](AI_Agent/2026-12-18_AI_Agent_6.md)
 
 - 2026-12-18
   - [단일 Agent 기반 업무 자동화](AI_Agent/2026-12-18_AI_Agent_7.md)
