@@ -584,8 +584,8 @@
 - 2026-12-21
   - [MCP를 활용한 외부 도구 연동](AI_Agent/2026-12-21_AI_Agent_6.md)
 
-- 2026-12-22
-  - [단일 Agent 기반 업무 자동화](AI_Agent/2026-12-22_AI_Agent_7.md)
+- 2026-12-23
+  - [단일 Agent 기반 업무 자동화](AI_Agent/2026-12-23_AI_Agent_7.md)
 
-- 2026-12-22
-  - [Agent 실행 결과 검증과 개선](AI_Agent/2026-12-22_AI_Agent_8.md)
+- 2026-12-23
+  - [Agent 실행 결과 검증과 개선](AI_Agent/2026-12-23_AI_Agent_8.md)
