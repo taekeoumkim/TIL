@@ -589,3 +589,27 @@
 
 - 2026-12-24
   - [Agent 실행 결과 검증과 개선](AI_Agent/2026-12-24_AI_Agent_8.md)
+
+
+## MLOps
+
+- 2026-12-28
+  - [DevOps와 MLOps](MLOps/2026-12-28_MLOps_1.md)
+
+- 2026-12-28
+  - [MLOps와 MLFlow](MLOps/2026-12-28_MLOps_2.md)
+
+- 2026-12-28
+  - [MLOps의 개념과 머신러닝 라이프사이클](MLOps/2026-12-28_MLOps_3.md)
+
+- 2026-12-29
+  - [MLflow를 활용한 실험 추적과 모델 관리](MLOps/2026-12-29_MLOps_4.md)
+
+- 2026-12-29
+  - [MLFlow Tracing과 RAG/AI Agent Evaluation](MLOps/2026-12-29_MLOps_5.md)
+
+- 2026-12-29
+  - [MLflow를 활용한 RAG/Agent 실행 추적](MLOps/2026-12-29_MLOps_6.md)
+
+- 2026-12-30
+  - [RAG/Agent 평가 결과 관리와 개선](MLOps/2026-12-30_MLOps_7.md)
