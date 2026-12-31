@@ -611,5 +611,20 @@
 - 2026-12-29
   - [MLflow를 활용한 RAG/Agent 실행 추적](MLOps/2026-12-29_MLOps_6.md)
 
+- 2026-12-29
+  - [RAG/Agent 평가 결과 관리와 개선](MLOps/2026-12-29_MLOps_7.md)
+
 - 2026-12-30
-  - [RAG/Agent 평가 결과 관리와 개선](MLOps/2026-12-30_MLOps_7.md)
+  - [FastAPI를 사용한 모델 서빙 선수 지식](MLOps/2026-12-30_MLOps_8.md)
+
+- 2026-12-30
+  - [모델 서빙과 FastAPI](MLOps/2026-12-30_MLOps_9.md)
+
+- 2026-12-31
+  - [FastAPI를 활용한 모델 및 Agent 서빙](MLOps/2026-12-31_MLOps_10.md)
+
+- 2026-12-31
+  - [Docker를 사용한 애플리케이션 실행 환경 구성](MLOps/2026-12-31_MLOps_11.md)
+
+- 2026-12-31
+  - [Docker의 이해와 컨테이너화](MLOps/2026-12-31_MLOps_12.md)
